@@ -107,6 +107,7 @@ public class Docente extends Persona {
           PreparedStatement parametro;
           cn = new Conexion();
           cn.abrir_conexion();
+         
           String query = "INSERT INTO docentes(nit,codigo,nombres,apellidos,direccion,telefono,fecha_nacimiento,genero, salario,id_profesiones) VALUES(?,?,?,?,?,?,?,?,?,?)";
           parametro = (PreparedStatement) cn.conexionBD.prepareStatement(query);
           parametro.setString(1, getNit());

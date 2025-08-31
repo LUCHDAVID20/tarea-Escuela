@@ -30,10 +30,12 @@ public class frm_personas extends javax.swing.JFrame {
         tbl_modelo.setColumnIdentifiers(encabezado);
         tbl_estudiantes.setModel(tbl_modelo);
          docente = new Docente();
+           profesiones = new Profesion();
          tbl_empleados.setModel(docente.leer());
+       tbl_profesion.setModel(profesiones.leer());
           tbl_estudiantes.setModel(estudiante.leer());
-         profesiones = new Profesion();
-         cmb_puestoe.setModel(profesiones.leer());
+       
+         cmb_puestoe.setModel(profesiones.leerr());
                  
     }
 
@@ -99,6 +101,19 @@ public class frm_personas extends javax.swing.JFrame {
         txt_salariod = new javax.swing.JTextField();
         cmb_generod = new javax.swing.JComboBox<>();
         lbl_generoe = new javax.swing.JLabel();
+        jPanel1 = new javax.swing.JPanel();
+        pa_empleados1 = new javax.swing.JPanel();
+        lbl_tituloe1 = new javax.swing.JLabel();
+        jsp_empleados1 = new javax.swing.JScrollPane();
+        tbl_profesion = new javax.swing.JTable();
+        txt_nombresp = new javax.swing.JTextField();
+        lbl_nombrese1 = new javax.swing.JLabel();
+        btn_crearp = new javax.swing.JButton();
+        lbl_idep = new javax.swing.JLabel();
+        btn_actualizarp = new javax.swing.JButton();
+        btn_borrarp = new javax.swing.JButton();
+        txt_Idp = new javax.swing.JTextField();
+        lbl_nombrese2 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
@@ -238,7 +253,7 @@ public class frm_personas extends javax.swing.JFrame {
                                 .addGap(16, 16, 16)
                                 .addComponent(txt_carnete, javax.swing.GroupLayout.PREFERRED_SIZE, 98, javax.swing.GroupLayout.PREFERRED_SIZE)))))
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-            .addComponent(jsp_clientes, javax.swing.GroupLayout.DEFAULT_SIZE, 808, Short.MAX_VALUE)
+            .addComponent(jsp_clientes, javax.swing.GroupLayout.DEFAULT_SIZE, 853, Short.MAX_VALUE)
         );
         pa_clientesLayout.setVerticalGroup(
             pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -395,7 +410,7 @@ public class frm_personas extends javax.swing.JFrame {
                         .addGroup(pa_empleadosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addComponent(lbl_ide, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(txt_fne, javax.swing.GroupLayout.PREFERRED_SIZE, 98, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 174, Short.MAX_VALUE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 219, Short.MAX_VALUE)
                         .addComponent(lbl_tituloe)
                         .addGap(219, 219, 219))
                     .addGroup(pa_empleadosLayout.createSequentialGroup()
@@ -449,7 +464,7 @@ public class frm_personas extends javax.swing.JFrame {
                                 .addGroup(pa_empleadosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                                     .addComponent(txt_codigoe, javax.swing.GroupLayout.PREFERRED_SIZE, 100, javax.swing.GroupLayout.PREFERRED_SIZE)
                                     .addComponent(txt_nombrese, javax.swing.GroupLayout.PREFERRED_SIZE, 150, javax.swing.GroupLayout.PREFERRED_SIZE))))
-                        .addComponent(jsp_empleados, javax.swing.GroupLayout.DEFAULT_SIZE, 796, Short.MAX_VALUE))
+                        .addComponent(jsp_empleados, javax.swing.GroupLayout.DEFAULT_SIZE, 841, Short.MAX_VALUE))
                     .addContainerGap()))
         );
         pa_empleadosLayout.setVerticalGroup(
@@ -514,6 +529,146 @@ public class frm_personas extends javax.swing.JFrame {
 
         jtp_principal.addTab("Docentes", pa_empleados);
 
+        lbl_tituloe1.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
+        lbl_tituloe1.setText("Formulario Profesiones");
+
+        tbl_profesion.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+                {null, null, null, null},
+                {null, null, null, null},
+                {null, null, null, null},
+                {null, null, null, null}
+            },
+            new String [] {
+                "Title 1", "Title 2", "Title 3", "Title 4"
+            }
+        ));
+        tbl_profesion.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                tbl_profesionMouseClicked(evt);
+            }
+        });
+        tbl_profesion.addKeyListener(new java.awt.event.KeyAdapter() {
+            public void keyReleased(java.awt.event.KeyEvent evt) {
+                tbl_profesionKeyReleased(evt);
+            }
+        });
+        jsp_empleados1.setViewportView(tbl_profesion);
+
+        lbl_nombrese1.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        lbl_nombrese1.setText("Profesion");
+
+        btn_crearp.setText("Crear");
+        btn_crearp.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_crearpActionPerformed(evt);
+            }
+        });
+
+        lbl_idep.setText("0");
+
+        btn_actualizarp.setText("Actualizar");
+        btn_actualizarp.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_actualizarpActionPerformed(evt);
+            }
+        });
+
+        btn_borrarp.setText("Borrar");
+        btn_borrarp.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btn_borrarpActionPerformed(evt);
+            }
+        });
+
+        lbl_nombrese2.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        lbl_nombrese2.setText("ID");
+
+        javax.swing.GroupLayout pa_empleados1Layout = new javax.swing.GroupLayout(pa_empleados1);
+        pa_empleados1.setLayout(pa_empleados1Layout);
+        pa_empleados1Layout.setHorizontalGroup(
+            pa_empleados1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pa_empleados1Layout.createSequentialGroup()
+                .addGroup(pa_empleados1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(pa_empleados1Layout.createSequentialGroup()
+                        .addGap(83, 83, 83)
+                        .addComponent(lbl_idep, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(pa_empleados1Layout.createSequentialGroup()
+                        .addGap(120, 120, 120)
+                        .addComponent(btn_crearp)
+                        .addGap(18, 18, 18)
+                        .addComponent(btn_actualizarp)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addGroup(pa_empleados1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(lbl_tituloe1)
+                            .addComponent(btn_borrarp)))
+                    .addGroup(pa_empleados1Layout.createSequentialGroup()
+                        .addGap(25, 25, 25)
+                        .addGroup(pa_empleados1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                            .addComponent(lbl_nombrese1)
+                            .addComponent(lbl_nombrese2))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addGroup(pa_empleados1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(txt_Idp, javax.swing.GroupLayout.PREFERRED_SIZE, 150, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(txt_nombresp, javax.swing.GroupLayout.PREFERRED_SIZE, 150, javax.swing.GroupLayout.PREFERRED_SIZE))))
+                .addGap(219, 295, Short.MAX_VALUE))
+            .addGroup(pa_empleados1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                .addGroup(pa_empleados1Layout.createSequentialGroup()
+                    .addContainerGap()
+                    .addComponent(jsp_empleados1, javax.swing.GroupLayout.DEFAULT_SIZE, 796, Short.MAX_VALUE)
+                    .addContainerGap()))
+        );
+        pa_empleados1Layout.setVerticalGroup(
+            pa_empleados1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(pa_empleados1Layout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(lbl_idep)
+                .addGap(2, 2, 2)
+                .addComponent(lbl_tituloe1)
+                .addGap(36, 36, 36)
+                .addGroup(pa_empleados1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(txt_nombresp, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(lbl_nombrese1))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(pa_empleados1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(txt_Idp, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(lbl_nombrese2))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(pa_empleados1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(btn_crearp)
+                    .addComponent(btn_actualizarp)
+                    .addComponent(btn_borrarp))
+                .addContainerGap(273, Short.MAX_VALUE))
+            .addGroup(pa_empleados1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                .addGroup(pa_empleados1Layout.createSequentialGroup()
+                    .addGap(273, 273, 273)
+                    .addComponent(jsp_empleados1, javax.swing.GroupLayout.DEFAULT_SIZE, 140, Short.MAX_VALUE)
+                    .addGap(31, 31, 31)))
+        );
+
+        javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
+        jPanel1.setLayout(jPanel1Layout);
+        jPanel1Layout.setHorizontalGroup(
+            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 853, Short.MAX_VALUE)
+            .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                .addGroup(jPanel1Layout.createSequentialGroup()
+                    .addGap(0, 0, Short.MAX_VALUE)
+                    .addComponent(pa_empleados1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addGap(0, 0, Short.MAX_VALUE)))
+        );
+        jPanel1Layout.setVerticalGroup(
+            jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGap(0, 453, Short.MAX_VALUE)
+            .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                .addGroup(jPanel1Layout.createSequentialGroup()
+                    .addGap(0, 0, Short.MAX_VALUE)
+                    .addComponent(pa_empleados1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addGap(0, 0, Short.MAX_VALUE)))
+        );
+
+        jtp_principal.addTab("Profesiones", jPanel1);
+
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
@@ -550,8 +705,9 @@ public class frm_personas extends javax.swing.JFrame {
 
     private void btn_creareActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_creareActionPerformed
         // TODO add your handling code here:
-       
+      
         try {
+             // boolean genero = cmb_generoc.getSelectedItem().toString();
              String generoTexto = cmb_generod.getSelectedItem().toString();
         String profesiones = cmb_puestoe.getSelectedItem().toString();
         double salario = Double.parseDouble(txt_salariod.getText());
@@ -594,6 +750,15 @@ public class frm_personas extends javax.swing.JFrame {
         cmb_generoc.setSelectedItem(tbl_estudiantes.getValueAt(fila, 8).toString());
         
    }
+  private void select_datos3(){
+           int fila = tbl_profesion.getSelectedRow();
+        lbl_idep.setText(tbl_profesion.getValueAt(fila, 0).toString());
+          txt_nombresp.setText(tbl_profesion.getValueAt(fila, 1).toString());
+     //  txt_Idp.setText(tbl_profesion.getValueAt(fila, 2).toString());
+      
+      
+        
+   }
    private void limpiar_datos(){
        lbl_ide.setText("");
        txt_codigoe.setText("");
@@ -619,6 +784,12 @@ public class frm_personas extends javax.swing.JFrame {
        txt_fnc.setText("");
     
        cmb_generoc.setSelectedItem("0) Elija genero");
+   }
+ private void limpiar_datos3(){
+      
+   txt_Idp.setText("");
+       txt_nombresp.setText("");
+       
    }
     private void tbl_empleadosMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_tbl_empleadosMouseClicked
         // TODO add your handling code here:
@@ -704,6 +875,51 @@ public class frm_personas extends javax.swing.JFrame {
  select_datos2();
     }//GEN-LAST:event_tbl_estudiantesKeyReleased
 
+    private void btn_borrarpActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_borrarpActionPerformed
+            try{
+        profesiones = new Profesion();
+        profesiones.setId(Integer.parseInt(lbl_idep.getText()));
+        profesiones.borrar();
+        tbl_profesion.setModel(profesiones.leer());
+        limpiar_datos3();
+        }catch(NumberFormatException ex){
+            System.out.println("Error metodo borrar: "+ ex.getMessage());
+        }
+    }//GEN-LAST:event_btn_borrarpActionPerformed
+
+    private void btn_actualizarpActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_actualizarpActionPerformed
+        try{
+       profesiones = new Profesion(txt_nombresp.getText(),Integer.parseInt(txt_Idp.getText()));
+       profesiones.actualizar();
+       tbl_profesion.setModel(profesiones.leer());
+       limpiar_datos3();
+       }catch(NumberFormatException ex){
+            System.out.println("Error metodo actualizar: "+ ex.getMessage());
+        }
+            
+    }//GEN-LAST:event_btn_actualizarpActionPerformed
+
+    private void btn_crearpActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_crearpActionPerformed
+        try {
+         
+      
+       profesiones = new Profesion(txt_nombresp.getText(),Integer.parseInt(txt_Idp.getText()));
+       profesiones.crear();
+       tbl_profesion.setModel(profesiones.leer());
+       }catch(NumberFormatException ex){
+            System.out.println("Error metodo crear: "+ ex.getMessage());
+        }
+        
+    }//GEN-LAST:event_btn_crearpActionPerformed
+
+    private void tbl_profesionKeyReleased(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_tbl_profesionKeyReleased
+        select_datos3();
+    }//GEN-LAST:event_tbl_profesionKeyReleased
+
+    private void tbl_profesionMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_tbl_profesionMouseClicked
+        select_datos3();
+    }//GEN-LAST:event_tbl_profesionMouseClicked
+
     /**
      * @param args the command line arguments
      */
@@ -732,15 +948,20 @@ public class frm_personas extends javax.swing.JFrame {
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton btn_actualizare;
     private javax.swing.JButton btn_actualizares;
+    private javax.swing.JButton btn_actualizarp;
     private javax.swing.JButton btn_borrare;
     private javax.swing.JButton btn_borrares;
+    private javax.swing.JButton btn_borrarp;
     private javax.swing.JButton btn_creare;
+    private javax.swing.JButton btn_crearp;
     private javax.swing.JButton btn_guardar;
     private javax.swing.JComboBox<String> cmb_generoc;
     private javax.swing.JComboBox<String> cmb_generod;
     private javax.swing.JComboBox<String> cmb_puestoe;
+    private javax.swing.JPanel jPanel1;
     private javax.swing.JScrollPane jsp_clientes;
     private javax.swing.JScrollPane jsp_empleados;
+    private javax.swing.JScrollPane jsp_empleados1;
     private javax.swing.JTabbedPane jtp_principal;
     private javax.swing.JLabel lbl_apellidosc;
     private javax.swing.JLabel lbl_apellidosp;
@@ -754,20 +975,27 @@ public class frm_personas extends javax.swing.JFrame {
     private javax.swing.JLabel lbl_generoe1;
     private javax.swing.JLabel lbl_ide;
     private javax.swing.JLabel lbl_idee;
+    private javax.swing.JLabel lbl_idep;
     private javax.swing.JLabel lbl_nitc;
     private javax.swing.JLabel lbl_nitd;
     private javax.swing.JLabel lbl_nombresc;
     private javax.swing.JLabel lbl_nombrese;
+    private javax.swing.JLabel lbl_nombrese1;
+    private javax.swing.JLabel lbl_nombrese2;
     private javax.swing.JLabel lbl_puestoe;
     private javax.swing.JLabel lbl_salariod;
     private javax.swing.JLabel lbl_telefonoc;
     private javax.swing.JLabel lbl_telefonoc1;
     private javax.swing.JLabel lbl_tituloc;
     private javax.swing.JLabel lbl_tituloe;
+    private javax.swing.JLabel lbl_tituloe1;
     private javax.swing.JPanel pa_clientes;
     private javax.swing.JPanel pa_empleados;
+    private javax.swing.JPanel pa_empleados1;
     private javax.swing.JTable tbl_empleados;
     private javax.swing.JTable tbl_estudiantes;
+    private javax.swing.JTable tbl_profesion;
+    private javax.swing.JTextField txt_Idp;
     private javax.swing.JTextField txt_apellidosc;
     private javax.swing.JTextField txt_apellidose;
     private javax.swing.JTextField txt_carnete;
@@ -780,6 +1008,7 @@ public class frm_personas extends javax.swing.JFrame {
     private javax.swing.JTextField txt_nitd;
     private javax.swing.JTextField txt_nombresc;
     private javax.swing.JTextField txt_nombrese;
+    private javax.swing.JTextField txt_nombresp;
     private javax.swing.JTextField txt_salariod;
     private javax.swing.JTextField txt_telefonoc;
     private javax.swing.JTextField txt_telefonoe;
