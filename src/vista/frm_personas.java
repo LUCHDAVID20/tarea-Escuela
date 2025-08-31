@@ -71,8 +71,8 @@ public class frm_personas extends javax.swing.JFrame {
         lbl_carnete = new javax.swing.JLabel();
         btn_actualizares = new javax.swing.JButton();
         btn_borrares = new javax.swing.JButton();
-        cmb_generoc = new javax.swing.JComboBox<>();
         lbl_generoe1 = new javax.swing.JLabel();
+        txt_generoe = new javax.swing.JTextField();
         pa_empleados = new javax.swing.JPanel();
         lbl_tituloe = new javax.swing.JLabel();
         lbl_apellidosp = new javax.swing.JLabel();
@@ -99,8 +99,8 @@ public class frm_personas extends javax.swing.JFrame {
         txt_nitd = new javax.swing.JTextField();
         lbl_salariod = new javax.swing.JLabel();
         txt_salariod = new javax.swing.JTextField();
-        cmb_generod = new javax.swing.JComboBox<>();
         lbl_generoe = new javax.swing.JLabel();
+        txt_generod = new javax.swing.JTextField();
         jPanel1 = new javax.swing.JPanel();
         pa_empleados1 = new javax.swing.JPanel();
         lbl_tituloe1 = new javax.swing.JLabel();
@@ -187,8 +187,6 @@ public class frm_personas extends javax.swing.JFrame {
             }
         });
 
-        cmb_generoc.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Item 1", "Item 2", "Item 3", "Item 4" }));
-
         lbl_generoe1.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         lbl_generoe1.setText("Genero");
 
@@ -197,7 +195,7 @@ public class frm_personas extends javax.swing.JFrame {
         pa_clientesLayout.setHorizontalGroup(
             pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, pa_clientesLayout.createSequentialGroup()
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addContainerGap(377, Short.MAX_VALUE)
                 .addComponent(lbl_tituloc)
                 .addGap(218, 218, 218))
             .addGroup(pa_clientesLayout.createSequentialGroup()
@@ -244,15 +242,13 @@ public class frm_personas extends javax.swing.JFrame {
                     .addGroup(pa_clientesLayout.createSequentialGroup()
                         .addGap(33, 33, 33)
                         .addGroup(pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addGroup(pa_clientesLayout.createSequentialGroup()
-                                .addComponent(lbl_generoe1)
-                                .addGap(38, 38, 38)
-                                .addComponent(cmb_generoc, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                            .addGroup(pa_clientesLayout.createSequentialGroup()
-                                .addComponent(lbl_carnete, javax.swing.GroupLayout.PREFERRED_SIZE, 61, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                .addGap(16, 16, 16)
-                                .addComponent(txt_carnete, javax.swing.GroupLayout.PREFERRED_SIZE, 98, javax.swing.GroupLayout.PREFERRED_SIZE)))))
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                            .addComponent(lbl_carnete, javax.swing.GroupLayout.PREFERRED_SIZE, 61, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(lbl_generoe1))
+                        .addGap(16, 16, 16)
+                        .addGroup(pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(txt_generoe, javax.swing.GroupLayout.PREFERRED_SIZE, 98, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(txt_carnete, javax.swing.GroupLayout.PREFERRED_SIZE, 98, javax.swing.GroupLayout.PREFERRED_SIZE))))
+                .addContainerGap(398, Short.MAX_VALUE))
             .addComponent(jsp_clientes, javax.swing.GroupLayout.DEFAULT_SIZE, 853, Short.MAX_VALUE)
         );
         pa_clientesLayout.setVerticalGroup(
@@ -270,38 +266,41 @@ public class frm_personas extends javax.swing.JFrame {
                         .addComponent(txt_nitc, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
                 .addGroup(pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(pa_clientesLayout.createSequentialGroup()
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addGroup(pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addGroup(pa_clientesLayout.createSequentialGroup()
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                .addGroup(pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(lbl_nombresc)
+                                    .addComponent(txt_nombresc, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGap(6, 6, 6)
+                                .addGroup(pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(lbl_apellidosc)
+                                    .addComponent(txt_apellidosc, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                .addGroup(pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                                    .addComponent(txt_direccionc, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                    .addComponent(lbl_direccionc))
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                .addGroup(pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(lbl_telefonoc)
+                                    .addComponent(txt_telefonoc, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                                .addGroup(pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                                    .addComponent(lbl_fnc)
+                                    .addComponent(txt_fnc, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                                .addComponent(lbl_idee))
+                            .addGroup(pa_clientesLayout.createSequentialGroup()
+                                .addGap(18, 18, 18)
+                                .addComponent(txt_generoe, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                         .addGroup(pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(lbl_nombresc)
-                            .addComponent(txt_nombresc, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addGap(6, 6, 6)
-                        .addGroup(pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(lbl_apellidosc)
-                            .addComponent(txt_apellidosc, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                            .addComponent(btn_guardar)
+                            .addComponent(btn_actualizares)
+                            .addComponent(btn_borrares)))
                     .addGroup(pa_clientesLayout.createSequentialGroup()
-                        .addGap(14, 14, 14)
-                        .addGroup(pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(lbl_generoe1)
-                            .addComponent(cmb_generoc, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                    .addComponent(txt_direccionc, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(lbl_direccionc))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(lbl_telefonoc)
-                    .addComponent(txt_telefonoc, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addGroup(pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(lbl_fnc)
-                    .addComponent(txt_fnc, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addComponent(lbl_idee)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addGroup(pa_clientesLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(btn_guardar)
-                    .addComponent(btn_actualizares)
-                    .addComponent(btn_borrares))
+                        .addGap(17, 17, 17)
+                        .addComponent(lbl_generoe1)))
                 .addGap(26, 26, 26)
                 .addComponent(jsp_clientes, javax.swing.GroupLayout.DEFAULT_SIZE, 140, Short.MAX_VALUE))
         );
@@ -392,8 +391,6 @@ public class frm_personas extends javax.swing.JFrame {
         lbl_salariod.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         lbl_salariod.setText("Salario");
 
-        cmb_generod.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Item 1", "Item 2", "Item 3", "Item 4" }));
-
         lbl_generoe.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         lbl_generoe.setText("Genero");
 
@@ -410,7 +407,7 @@ public class frm_personas extends javax.swing.JFrame {
                         .addGroup(pa_empleadosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addComponent(lbl_ide, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(txt_fne, javax.swing.GroupLayout.PREFERRED_SIZE, 98, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 219, Short.MAX_VALUE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 221, Short.MAX_VALUE)
                         .addComponent(lbl_tituloe)
                         .addGap(219, 219, 219))
                     .addGroup(pa_empleadosLayout.createSequentialGroup()
@@ -430,13 +427,13 @@ public class frm_personas extends javax.swing.JFrame {
                                 .addComponent(txt_nitd, javax.swing.GroupLayout.PREFERRED_SIZE, 100, javax.swing.GroupLayout.PREFERRED_SIZE))
                             .addComponent(btn_borrare)
                             .addGroup(pa_empleadosLayout.createSequentialGroup()
-                                .addComponent(lbl_salariod, javax.swing.GroupLayout.PREFERRED_SIZE, 64, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addGroup(pa_empleadosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                    .addComponent(lbl_salariod, javax.swing.GroupLayout.PREFERRED_SIZE, 64, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                    .addComponent(lbl_generoe))
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                                .addComponent(txt_salariod, javax.swing.GroupLayout.PREFERRED_SIZE, 100, javax.swing.GroupLayout.PREFERRED_SIZE))
-                            .addGroup(pa_empleadosLayout.createSequentialGroup()
-                                .addComponent(lbl_generoe)
-                                .addGap(38, 38, 38)
-                                .addComponent(cmb_generod, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                                .addGroup(pa_empleadosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                    .addComponent(txt_generod, javax.swing.GroupLayout.PREFERRED_SIZE, 98, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                    .addComponent(txt_salariod, javax.swing.GroupLayout.PREFERRED_SIZE, 100, javax.swing.GroupLayout.PREFERRED_SIZE))))
                         .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))))
             .addGroup(pa_empleadosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                 .addGroup(pa_empleadosLayout.createSequentialGroup()
@@ -485,7 +482,7 @@ public class frm_personas extends javax.swing.JFrame {
                 .addGap(18, 18, 18)
                 .addGroup(pa_empleadosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(lbl_generoe)
-                    .addComponent(cmb_generod, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(txt_generod, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(23, 23, 23)
                 .addGroup(pa_empleadosLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
                     .addComponent(lbl_fne1)
@@ -682,15 +679,17 @@ public class frm_personas extends javax.swing.JFrame {
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
-
+private void actualizarComboProfesiones() {
+        Profesion profesion = new Profesion();
+        cmb_puestoe.setModel(profesion.leerr());
+        cmb_puestoe.setSelectedIndex(0); // vuelve a "Elija Profesion"
+    }
     private void btn_guardarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_guardarActionPerformed
         // TODO add your handling code here:
           
         try {
-             String generoTexto = cmb_generoc.getSelectedItem().toString();
-       
-    
-        boolean genero = generoTexto.equalsIgnoreCase("Masculino");
+             String generoTxt = txt_generoe.getText().trim().toLowerCase(); boolean genero; 
+             switch (generoTxt) { case "masculino": genero = true; break; case "femenino": genero = false; break; default: JOptionPane.showMessageDialog(this, "El campo género solo puede ser 'Masculino' o 'Femenino'."); return; }
         
       
        estudiante = new Estudiante(txt_carnete.getText(),txt_nitc.getText(),0,txt_nombresc.getText(),txt_apellidosc.getText(),txt_direccionc.getText(),txt_telefonoc.getText(),txt_fnc.getText(), genero);
@@ -708,16 +707,20 @@ public class frm_personas extends javax.swing.JFrame {
       
         try {
              // boolean genero = cmb_generoc.getSelectedItem().toString();
-             String generoTexto = cmb_generod.getSelectedItem().toString();
+             String generoTxt = txt_generod.getText().trim().toLowerCase(); boolean genero; 
+             switch (generoTxt) { case "masculino": genero = true; break; case "femenino": genero = false; break; default: JOptionPane.showMessageDialog(this, "El campo género solo puede ser 'Masculino' o 'Femenino'."); return; }
+        
         String profesiones = cmb_puestoe.getSelectedItem().toString();
         double salario = Double.parseDouble(txt_salariod.getText());
-        boolean genero = generoTexto.equalsIgnoreCase("Masculino");
+       
         int pos = profesiones.indexOf(')');
         int id_profesiones = 0;
         id_profesiones = Integer.parseInt(profesiones.substring(0,pos));
        docente = new Docente(txt_codigoe.getText(),txt_nitd.getText(),0,id_profesiones,txt_nombrese.getText(),txt_apellidose.getText(),txt_direccione.getText(),txt_telefonoe.getText(),txt_fne.getText(), genero,salario);
        docente.crear();
+      
        tbl_empleados.setModel(docente.leer());
+       actualizarComboProfesiones();
        }catch(NumberFormatException ex){
             System.out.println("Error metodo crear: "+ ex.getMessage());
         }
@@ -733,8 +736,9 @@ public class frm_personas extends javax.swing.JFrame {
         txt_direccione.setText(tbl_empleados.getValueAt(fila, 5).toString());
         txt_telefonoe.setText(tbl_empleados.getValueAt(fila, 6).toString());
         txt_fne.setText(tbl_empleados.getValueAt(fila, 7).toString());
+        txt_generod.setText(tbl_empleados.getValueAt(fila, 8).toString());
         cmb_puestoe.setSelectedItem(tbl_empleados.getValueAt(fila, 10).toString());
-        cmb_generod.setSelectedItem(tbl_empleados.getValueAt(fila, 8).toString());
+        //cmb_generod.setSelectedItem(tbl_empleados.getValueAt(fila, 8).toString());
         txt_salariod.setText(tbl_empleados.getValueAt(fila, 9).toString());
    }
       private void select_datos2(){
@@ -747,14 +751,16 @@ public class frm_personas extends javax.swing.JFrame {
         txt_direccionc.setText(tbl_estudiantes.getValueAt(fila, 5).toString());
         txt_telefonoc.setText(tbl_estudiantes.getValueAt(fila, 6).toString());
         txt_fnc.setText(tbl_estudiantes.getValueAt(fila, 7).toString());
-        cmb_generoc.setSelectedItem(tbl_estudiantes.getValueAt(fila, 8).toString());
+                txt_generoe.setText(tbl_estudiantes.getValueAt(fila, 8).toString());
+
+        //cmb_generoc.setSelectedItem(tbl_estudiantes.getValueAt(fila, 8).toString());
         
    }
   private void select_datos3(){
            int fila = tbl_profesion.getSelectedRow();
-        lbl_idep.setText(tbl_profesion.getValueAt(fila, 0).toString());
+       lbl_idep.setText(tbl_profesion.getValueAt(fila, 0).toString());
           txt_nombresp.setText(tbl_profesion.getValueAt(fila, 1).toString());
-     //  txt_Idp.setText(tbl_profesion.getValueAt(fila, 2).toString());
+      //txt_Idp.setText(tbl_profesion.getValueAt(fila, 0).toString());
       
       
         
@@ -769,8 +775,9 @@ public class frm_personas extends javax.swing.JFrame {
        txt_direccione.setText("");
        txt_telefonoe.setText("");
        txt_fne.setText("");
+        txt_generod.setText("");
        cmb_puestoe.setSelectedItem("0) Elija Puesto");
-       cmb_generod.setSelectedItem("0) Elija genero");
+       //cmb_generod.setSelectedItem("0) Elija genero");
    }
    
      private void limpiar_datos2(){
@@ -782,15 +789,17 @@ public class frm_personas extends javax.swing.JFrame {
        txt_direccionc.setText("");
        txt_telefonoc.setText("");
        txt_fnc.setText("");
-    
-       cmb_generoc.setSelectedItem("0) Elija genero");
+      txt_generoe.setText("");
+      // cmb_generoc.setSelectedItem("0) Elija genero");
    }
  private void limpiar_datos3(){
-      
+        lbl_idep.setText("");
    txt_Idp.setText("");
        txt_nombresp.setText("");
        
    }
+ 
+     
     private void tbl_empleadosMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_tbl_empleadosMouseClicked
         // TODO add your handling code here:
                 select_datos();
@@ -804,10 +813,10 @@ public class frm_personas extends javax.swing.JFrame {
     private void btn_actualizareActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_actualizareActionPerformed
         // TODO add your handling code here:
        try{
-          String generoTexto = cmb_generod.getSelectedItem().toString();
+          String generoTxt = txt_generod.getText().trim().toLowerCase(); boolean genero; 
+             switch (generoTxt) { case "masculino": genero = true; break; case "femenino": genero = false; break; default: JOptionPane.showMessageDialog(this, "El campo género solo puede ser 'Masculino' o 'Femenino'."); return; }
         String profesiones = cmb_puestoe.getSelectedItem().toString();
          double salario = Double.parseDouble(txt_salariod.getText());
-        boolean genero = generoTexto.equalsIgnoreCase("Masculino");
        int pos = profesiones.indexOf(')');
        int id_profesiones = 0;
        id_profesiones = Integer.parseInt(profesiones.substring(0,pos));
@@ -841,8 +850,8 @@ public class frm_personas extends javax.swing.JFrame {
     private void btn_actualizaresActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_actualizaresActionPerformed
        try{
          
-     String generoTexto = cmb_generoc.getSelectedItem().toString();
-        boolean genero = generoTexto.equalsIgnoreCase("Masculino");
+     String generoTxt = txt_generoe.getText().trim().toLowerCase(); boolean genero; 
+             switch (generoTxt) { case "masculino": genero = true; break; case "femenino": genero = false; break; default: JOptionPane.showMessageDialog(this, "El campo género solo puede ser 'Masculino' o 'Femenino'."); return; }
        estudiante = new Estudiante(txt_carnete.getText(),txt_nitc.getText(), Integer.parseInt(lbl_idee.getText()),txt_nombresc.getText(),txt_apellidosc.getText(),txt_direccionc.getText(),txt_telefonoc.getText(),txt_fnc.getText(), genero);
        estudiante.actualizar();
        tbl_estudiantes.setModel(estudiante.leer());
@@ -889,7 +898,7 @@ public class frm_personas extends javax.swing.JFrame {
 
     private void btn_actualizarpActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btn_actualizarpActionPerformed
         try{
-       profesiones = new Profesion(txt_nombresp.getText(),Integer.parseInt(txt_Idp.getText()));
+       profesiones = new Profesion(txt_nombresp.getText(),Integer.parseInt(lbl_idep.getText()));
        profesiones.actualizar();
        tbl_profesion.setModel(profesiones.leer());
        limpiar_datos3();
@@ -906,6 +915,7 @@ public class frm_personas extends javax.swing.JFrame {
        profesiones = new Profesion(txt_nombresp.getText(),Integer.parseInt(txt_Idp.getText()));
        profesiones.crear();
        tbl_profesion.setModel(profesiones.leer());
+       actualizarComboProfesiones();
        }catch(NumberFormatException ex){
             System.out.println("Error metodo crear: "+ ex.getMessage());
         }
@@ -955,8 +965,6 @@ public class frm_personas extends javax.swing.JFrame {
     private javax.swing.JButton btn_creare;
     private javax.swing.JButton btn_crearp;
     private javax.swing.JButton btn_guardar;
-    private javax.swing.JComboBox<String> cmb_generoc;
-    private javax.swing.JComboBox<String> cmb_generod;
     private javax.swing.JComboBox<String> cmb_puestoe;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JScrollPane jsp_clientes;
@@ -1004,6 +1012,8 @@ public class frm_personas extends javax.swing.JFrame {
     private javax.swing.JTextField txt_direccione;
     private javax.swing.JTextField txt_fnc;
     private javax.swing.JTextField txt_fne;
+    private javax.swing.JTextField txt_generod;
+    private javax.swing.JTextField txt_generoe;
     private javax.swing.JTextField txt_nitc;
     private javax.swing.JTextField txt_nitd;
     private javax.swing.JTextField txt_nombresc;

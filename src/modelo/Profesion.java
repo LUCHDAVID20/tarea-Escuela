@@ -65,7 +65,6 @@ public class Profesion {
       String datos[] = new String[2];
       while(consulta.next()){
           datos[0] = consulta.getString("id");
-        
           datos[1] = consulta.getString("profesion");
           tabla.addRow(datos);
       }
@@ -101,7 +100,7 @@ public class Profesion {
           PreparedStatement parametro;
           cn = new Conexion();
           cn.abrir_conexion();
-          String query = "update profesiones set profesion=? set id_profesiones=? where id_profesiones = ?;";
+          String query = "update profesiones set profesion=? where id_profesiones = ?;";
           parametro = (PreparedStatement) cn.conexionBD.prepareStatement(query);
            parametro.setString(1, getProfesion());
          

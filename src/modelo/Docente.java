@@ -90,7 +90,8 @@ public class Docente extends Persona {
           datos[5] = consulta.getString("direccion");
           datos[6] = consulta.getString("telefono");
           datos[7] = consulta.getString("fecha_nacimiento");
-          datos[8] = consulta.getString("genero");
+          boolean genero = consulta.getBoolean ("genero");
+          datos[8] = genero ? "Masculino" : "Femenino";
           datos[9] = consulta.getString("salario");
           datos[10] = consulta.getString("profesion");
           tabla.addRow(datos);
